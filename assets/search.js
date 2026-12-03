@@ -76,7 +76,7 @@
     function card(job) {
         const node = document.querySelector('#job-card-template').content.firstElementChild.cloneNode(true);
         node.dataset.jobId = job.id;
-        node.querySelector('[data-job-link]').href = `${root}jobs/${encodeURIComponent(job.id)}/`;
+        node.querySelector('[data-job-link]').href = `${root}listings/${encodeURIComponent(job.id)}/`;
         for (const field of ['title', 'category', 'location', 'description', 'company'])
             node.querySelector(`[data-${field}]`).textContent = job[field] || '';
         node.querySelector('[data-company]').hidden = !job.company;
