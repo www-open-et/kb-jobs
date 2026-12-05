@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-05T09:57:03.536495195+00:00[UTC]",
+  "generated_at": "2026-12-05T10:59:51.996178689+00:00[UTC]",
   "source": "https://jobs.kalexmat.com",
-  "listings": 2069,
+  "site": "kb-jobs",
+  "tenant_id": "bd783967-71ab-4344-8e5f-426fe7c8c3f9",
+  "listings": 2073,
   "generator": "Laravel Rust / YH-ssg",
   "pilot": true
 }
