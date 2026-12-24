@@ -5,9 +5,9 @@
   "source": "https://jobs.kalexmat.com",
   "base_url": "https://jobss.kalexmat.com/",
   "read_only": true,
-  "total": 3210,
-  "generated_at": "2026-12-23T21:34:53.069644806Z",
-  "snapshot_id": "7284f5e7d731dd8510bcae6bf78cfb86eb9c25e25c1a658bd73c240769fbec2a",
+  "total": 3212,
+  "generated_at": "2026-12-24T01:53:22.081320897Z",
+  "snapshot_id": "a591e5c4638e61939b6191683eb46fbc0c7a020133723c6a5e7bd35c3976e0a1",
   "data_url": "https://jobss.kalexmat.com/data.json",
-  "data_sha256": "dbf6340cea03a49730636f7b9f076f8243660595959f7703bba397ffee5b7712"
+  "data_sha256": "138cf5b37e172a06efd8de508fbc6d43013b257483901d394f70c213689844bd"
 }
